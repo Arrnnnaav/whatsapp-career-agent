@@ -1,0 +1,45 @@
+{
+  "conversations": 4,
+  "user_messages_per_conversation": 19,
+  "short_term_window_messages": "8-16 (8 turns kept verbatim; compaction at 16)",
+  "probe_accuracy_full": 1.0,
+  "probe_accuracy_window_only": 0.5,
+  "per_probe_full": {
+    "city": 1.0,
+    "salary": 1.0,
+    "skills": 1.0,
+    "dealbreaker": 1.0,
+    "name": 1.0
+  },
+  "per_probe_window_only": {
+    "city": 1.0,
+    "salary": 0.75,
+    "skills": 0.0,
+    "dealbreaker": 0.0,
+    "name": 0.75
+  },
+  "changed_fact_correct_full": 1.0,
+  "changed_fact_stale_full": 0.0,
+  "changed_fact_correct_window_only": 1.0,
+  "profile_field_accuracy": 0.9,
+  "profile_field_accuracy_by_key": {
+    "city": 1.0,
+    "min_salary_lpa": 1.0,
+    "skills": 0.75,
+    "dealbreakers": 0.75,
+    "name": 1.0
+  },
+  "turn_latency_p50_ms": 18262,
+  "turn_latency_p95_ms": 42822,
+  "llm_stats": {
+    "embed_calls": 86,
+    "chat_calls": 200,
+    "chat_ms": 1703157,
+    "guard:unbacked_claim": 6,
+    "tool:search_jobs": 6,
+    "compactions": 16,
+    "guard:invented_job": 1,
+    "guard:forced_search": 1,
+    "fact_rejected": 1
+  }
+}

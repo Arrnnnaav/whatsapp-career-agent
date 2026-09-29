@@ -92,7 +92,21 @@ All three are fixed and covered by tests.
 
 ### Long-conversation memory (`python -m eval.memory_eval`)
 
-RESULTS_MEMORY
+4 scripted two-session conversations, 19 user messages each. Session-1 facts are pushed out of the verbatim window by filler; in session 2 one fact changes (city or salary), then 5 probe questions. String-match scoring, no LLM judge. The baseline replays the exact same recent-turn window with the long-term layer switched off.
+
+| Probe | With memory layer | Same window, no memory layer |
+|---|---|---|
+| city | 100% | 100% |
+| salary | 100% | 75% |
+| skills | 100% | 0% |
+| dealbreaker | 100% | 0% |
+| name | 100% | 75% |
+| **all probes** | **100%** | **50%** |
+
+- Changed fact answered with the new value: 100% with memory vs 100% without; stale old value repeated: 0%.
+- Stored profile fields exactly right at the end: 90% (city 100%, min_salary_lpa 100%, skills 75%, dealbreakers 75%, name 100%).
+- Small sample (4 conversations, 20 probes); treat it as a smoke-level ablation.
+
 
 ## Run it
 
