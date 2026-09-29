@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.claude/
+CLAUDE.md
+eval/results/memory_transcripts.jsonl
+*_tmp.py
+eval/results/memory_run.log

@@ -1,0 +1,13 @@
+{
+  "users": 200,
+  "messages_sent": 1000,
+  "duplicate_deliveries_sent": 181,
+  "duplicates_accepted": 0,
+  "messages_processed": 1000,
+  "users_with_exact_order": 200,
+  "turns_after_debounce": 248,
+  "transient_failures_injected": 16,
+  "dead_lettered": 1,
+  "elapsed_s": 4.3,
+  "throughput_msgs_per_s": 232.3
+}

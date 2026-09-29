@@ -1,0 +1,67 @@
+{
+  "queries": 60,
+  "jobs": 1200,
+  "k": 10,
+  "methods": {
+    "bm25_only": {
+      "ndcg@10": 0.123,
+      "recall@10": 0.09,
+      "precision@10": 0.085,
+      "mrr": 0.199,
+      "topic_precision@10": 1.0,
+      "constraint_violations@10": 0.915,
+      "latency_p50_ms": 2.3,
+      "latency_p95_ms": 4.5
+    },
+    "vector_only": {
+      "ndcg@10": 0.087,
+      "recall@10": 0.087,
+      "precision@10": 0.082,
+      "mrr": 0.228,
+      "topic_precision@10": 0.823,
+      "constraint_violations@10": 0.905,
+      "latency_p50_ms": 89.1,
+      "latency_p95_ms": 103.4
+    },
+    "hybrid_rrf": {
+      "ndcg@10": 0.093,
+      "recall@10": 0.08,
+      "precision@10": 0.077,
+      "mrr": 0.164,
+      "topic_precision@10": 0.943,
+      "constraint_violations@10": 0.918,
+      "latency_p50_ms": 94.6,
+      "latency_p95_ms": 131.5
+    },
+    "vector+filters": {
+      "ndcg@10": 0.675,
+      "recall@10": 0.755,
+      "precision@10": 0.695,
+      "mrr": 0.852,
+      "topic_precision@10": 0.695,
+      "constraint_violations@10": 0.0,
+      "latency_p50_ms": 87.0,
+      "latency_p95_ms": 110.8
+    },
+    "hybrid+filters": {
+      "ndcg@10": 0.836,
+      "recall@10": 0.862,
+      "precision@10": 0.792,
+      "mrr": 0.94,
+      "topic_precision@10": 0.792,
+      "constraint_violations@10": 0.0,
+      "latency_p50_ms": 73.0,
+      "latency_p95_ms": 96.6
+    },
+    "full (hybrid+filters+rerank)": {
+      "ndcg@10": 0.927,
+      "recall@10": 0.86,
+      "precision@10": 0.793,
+      "mrr": 0.992,
+      "topic_precision@10": 0.793,
+      "constraint_violations@10": 0.0,
+      "latency_p50_ms": 80.9,
+      "latency_p95_ms": 99.8
+    }
+  }
+}
