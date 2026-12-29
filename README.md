@@ -83,6 +83,8 @@ Latency is measured in-process on one machine, and most of it is embedding the q
 | Transient failures injected (all recovered) | 16 |
 | Dead-lettered | 1 (the deliberate poison message) |
 
+Repeated 2026-12-29 on a clean clone: 1000 of 1000 messages processed, 200 of 200 users in exact order, 182 duplicates injected and 0 processed, 21 injected failures all recovered. The retrieval table above also came out the same (final nDCG@10 0.927).
+
 The first runs of this eval found three real bugs:
 - Redis connection-pool exhaustion.
 - Slow turns reclaimed as if their worker had died, which dead-lettered 55 healthy users.
@@ -125,4 +127,4 @@ curl localhost:8000/users/me/memory       # profile, summary, episodic memories
 
 WhatsApp: set the `TWILIO_*` variables and point the Twilio sandbox webhook at `/webhook/twilio`.
 
-Tests: `pytest` (unit tests with fakeredis and a mocked Ollama; the evals exercise the real stack).
+Tests: `pytest` (29 unit tests with fakeredis and a mocked Ollama; the evals exercise the real stack).
